@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Cross Browser test]" guice-stage="DEVELOPMENT" verbose="3">
+  <test thread-count="5" name="Compatible test on diffrent broswer(failed)" verbose="3">
+    <classes>
+      <class name="CrossBroswertesting.CrossBroswerTestOnSingleProgram">
+        <methods>
+          <include name="FireFoxBroswerTest2"/>
+        </methods>
+      </class> <!-- CrossBroswertesting.CrossBroswerTestOnSingleProgram -->
+    </classes>
+  </test> <!-- Compatible test on diffrent broswer(failed) -->
+</suite> <!-- Failed suite [Cross Browser test] -->

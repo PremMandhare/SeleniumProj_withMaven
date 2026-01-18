@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Cross Browser test" parallel="classes" thread-count="3">
+
+<test name ="Compatible test on diffrent broswer">
+
+<classes>
+<class name="CrossBroswertesting.ChromeTest"></class>
+<class name="CrossBroswertesting.FireFoxTest"></class>
+<class name="CrossBroswertesting.EdgeBrowserTest"></class>
+
+
+</classes>
+
+
+</test>
+</suite>
